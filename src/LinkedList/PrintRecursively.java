@@ -14,6 +14,11 @@ public class PrintRecursively {
         Node b = new Node(6);
         Node c = new Node(7);
         Node d = new Node(58);
+        a.next = b;
+        b.next = c;
+        c.next = d;
+
+        printRecursively(a);
 
     }
 //    print recursively
