@@ -46,6 +46,7 @@ public class AddLL {
                 System.out.print(temp.data + " -> ");
                 temp = temp.next;
             }
+                System.out.println();
         }
 //        print length of ll
          int length(){
@@ -67,7 +68,6 @@ public class AddLL {
         ll.insertAtEnd(5);
         ll.insertAtEnd(6);
          ll.display();
-        System.out.println();
         System.out.println("length of LL is: " + ll.length());
         ll.insertAthead(3);
         ll.insertAthead(2);
