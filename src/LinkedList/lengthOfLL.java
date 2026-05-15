@@ -22,11 +22,11 @@ public class lengthOfLL {
         System.out.println(length(a));
 
     }
-    public static int length(Node a){
+    public static int length(Node head){
         int count = 0;
-        while (a!=null){
+        while (head!=null){
             count++;
-            a = a.next;
+            head = head.next;
         }
         return count;
     }
